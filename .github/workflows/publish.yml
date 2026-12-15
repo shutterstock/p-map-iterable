@@ -52,7 +52,7 @@ jobs:
 
       - name: Populate completed dependencies
         id: configure-nodejs
-        uses: pwrdrvr/configure-nodejs@8876dbf3c524c8a765543dae3ae5b55d7b5ecfb3 # v1.6.0
+        uses: pwrdrvr/configure-nodejs@d416c1c78119b25fe03ee3ef78b75af0d69b10a7 # v1.7.1
         with:
           node-version: '^24.0.0'
           package-manager: pnpm
@@ -81,7 +81,7 @@ jobs:
 
       - name: Restore completed dependencies
         id: configure-nodejs
-        uses: pwrdrvr/configure-nodejs@8876dbf3c524c8a765543dae3ae5b55d7b5ecfb3 # v1.6.0
+        uses: pwrdrvr/configure-nodejs@d416c1c78119b25fe03ee3ef78b75af0d69b10a7 # v1.7.1
         with:
           node-version: '^24.0.0'
           package-manager: pnpm
@@ -102,7 +102,7 @@ jobs:
       # Do not set registry-url: it creates token authentication in .npmrc.
       # Node 24.10.0 bundles npm 11.6.1, above the OIDC minimum of 11.5.1.
       - name: Select tooling for npm trusted publishing
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
         with:
           node-version: '^24.10.0'
           check-latest: false
@@ -161,7 +161,7 @@ jobs:
 
       - name: Restore completed dependencies
         id: configure-nodejs
-        uses: pwrdrvr/configure-nodejs@8876dbf3c524c8a765543dae3ae5b55d7b5ecfb3 # v1.6.0
+        uses: pwrdrvr/configure-nodejs@d416c1c78119b25fe03ee3ef78b75af0d69b10a7 # v1.7.1
         with:
           node-version: '^24.0.0'
           package-manager: pnpm

@@ -20,7 +20,7 @@ type WaiterResolverFunc = (value: unknown) => void;
  * `enqueue` blocks when the queue is full, until an item is read with `dequeue`, or done
  * `dequeue` blocks when the queue is empty, until an item is added with `enqueue`, or done
  * `done` must be called when no more items will be added
- * `dequeue` returns `undefined` there are no more items and processing is complete
+ * `dequeue` returns `undefined` when there are no more items and processing is complete
  *
  * @category Low-Level
  */
@@ -82,7 +82,7 @@ export class BlockingQueue<Element> {
     // Just mark that we're done adding
     this._doneAdding = true;
 
-    // If there are writers waiting then then they will release the waiting readers
+    // If there are writers waiting then they will release the waiting readers
     // The reader that sees the writer count hit zero will clean up
     if (this._writersWaiting.length !== 0) {
       return;
